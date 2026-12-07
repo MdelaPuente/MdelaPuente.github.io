@@ -23,7 +23,7 @@ repository               : "MdelaPuente/MdelaPuente.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile_pic.jpeg"
   name             : "Miguel de la Puente"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral researcher in Computational Chemistry"
